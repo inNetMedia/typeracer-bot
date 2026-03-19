@@ -1,0 +1,15 @@
+{
+  "name": "typeracer-bot",
+  "version": "1.0.0",
+  "description": "robot for fast typing competetion",
+  "license": "ISC",
+  "author": "Sammy",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "start"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.39.1"
+  }
+}
